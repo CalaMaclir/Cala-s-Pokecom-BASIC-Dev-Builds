@@ -3,26 +3,26 @@
   "channel": "development",
   "board": "pico2_w",
   "version": "0.99",
-  "build": 1109,
-  "tag": "dev-v0.99-build1109",
+  "build": 1110,
+  "tag": "dev-v0.99-build1110",
   "prerelease": true,
   "hardware_acceptance": "NOT_VERIFIED_BY_THIS_PUBLICATION",
-  "source_sha": "96a1b7487a08b51b84bffb312160052317fb23cd",
-  "release_url": "https://github.com/CalaMaclir/Cala-s-Pokecom-BASIC-Dev-Builds/releases/tag/dev-v0.99-build1109",
+  "source_sha": "11e67408c096920ba76bf3e1a037c624d0912185",
+  "release_url": "https://github.com/CalaMaclir/Cala-s-Pokecom-BASIC-Dev-Builds/releases/tag/dev-v0.99-build1110",
   "uf2": {
-    "url": "https://github.com/CalaMaclir/Cala-s-Pokecom-BASIC-Dev-Builds/releases/download/dev-v0.99-build1109/Cala-Pokecom-BASIC-dev-v0.99-build1109-pico2w.uf2.enc",
-    "name": "Cala-Pokecom-BASIC-dev-v0.99-build1109-pico2w.uf2.enc",
+    "url": "https://github.com/CalaMaclir/Cala-s-Pokecom-BASIC-Dev-Builds/releases/download/dev-v0.99-build1110/Cala-Pokecom-BASIC-dev-v0.99-build1110-pico2w.uf2.enc",
+    "name": "Cala-Pokecom-BASIC-dev-v0.99-build1110-pico2w.uf2.enc",
     "bytes": 3681280,
-    "sha256": "8482e56662b7eb840c8fce880a5e5bd38a90a4128a9384087a034d16f43171a6"
+    "sha256": "45861032e2f75078293267274193a7b2c023ba40bb6b787fbd0c75383a5fdc21"
   },
   "encryption": {
     "suite": "HPKE-X25519-HKDF-SHA256-ChaCha20Poly1305-v1",
     "bytes": 3688480,
-    "sha256": "376943665710dbe1d946a1978c343dfdf9e53c54331ec8a3a45f7c613d59b1ba",
-    "nonce": "5a8f14d6",
-    "recipients": "0de0f218b5af07192384e350b961516a45b1f6d3aa5ba2c8f753dd16bdd27c0769ebb9ab80b54702fb6d54447c3e3edf41d1d916134df53f64e44d31a45766277186c7fe43b34b57ea795215cb3f8855f2f72045720bee2e1f87d1b109040f13ead0320bf757f2c4c68b4044e990cd62"
+    "sha256": "06ced39a034a8820c91374029ba7f58b0f3607d4c66eb98459a06ab1ecc5c877",
+    "nonce": "60c5c07c",
+    "recipients": "0de0f218b5af07192384e350b961516a45b1f6d3aa5ba2c8f753dd16bdd27c078405faa4e6332614c300715b6f132e6f5a6cfcebc88c4f859c632ae03cf4841f5094de02442e118accfe3988b285e5d57c4627f252c11f892e0fc9e69458505d02805b7cb976ae61eef3e6cd0d927a56"
   },
   "algorithm": "Ed25519",
   "key_id": "cpb-ed25519-2026-01",
-  "signature": "d56df57e4ce413fa199042ebfe580bef607cd8a794f5e81fada6205c7205025135f0b8aea69499681a098f7876ed0bb9b7891645aea1ee70f13e5cb6ef97420a"
+  "signature": "7cb3d6dadcb3e0e3eafdbb0930a08be45dccecb43160f3afe5c87957712b3ee9811a49fd90fdafa75a6cf612ebd4f5a196582d6fd0aa1a4ef2042c8554e9f40c"
 }
